@@ -1,0 +1,1 @@
+https://github.com/jakierbx/tflAPI-roblox/wiki/Get-Line-Status
